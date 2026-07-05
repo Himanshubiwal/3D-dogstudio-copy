@@ -1,11 +1,12 @@
-import React from 'react'
+import Dog from "./components/Dog";
 
 const App = () => {
-  return (
-    <div>
-      hello
-    </div>
-  )
-}
 
-export default App
+
+
+  return (
+    <Dog/>
+  );
+};
+
+export default App;
